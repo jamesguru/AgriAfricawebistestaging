@@ -1,0 +1,41 @@
+partner-img {
+    max-width: 150px;
+    height: 7rem;
+    padding: 0 15px;
+    object-fit: cover;
+}
+
+partner-img:last-of-type {
+    padding-left: 0;
+}
+
+.inner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    height: 7rem;
+}
+
+.wrapper {
+    position: absolute;
+    display: flex;
+}
+
+.section1 {
+    display: flex;
+    animation: swipe var(--speed) linear infinite backwards;
+}
+
+.section1:hover {
+    animation-play-state: paused;
+}
+
+@keyframes swipe {
+    0% {
+        transform: translate(0);
+    }
+
+    100% {
+        transform: translate(-100%);
+    }
+}

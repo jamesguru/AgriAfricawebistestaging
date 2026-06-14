@@ -1,0 +1,78 @@
+/* Ensure Swiper pagination dots are visible and positioned at the bottom center */
+/* Make Swiper pagination dots highly visible */
+.custom-swiper-pagination .swiper-pagination {
+  position: absolute !important;
+  bottom: 40px !important;
+  left: 0;
+  right: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 30;
+  pointer-events: auto;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet {
+  background: #fff;
+  border: 1px solid #2563eb;
+  opacity: 1;
+  width: 8px;
+  height: 8px;
+  margin: 0 8px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  transition: background 0.2s, border 0.2s;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet-active {
+  background: oklch(72.3% 0.219 149.579);
+  border: 2px solid oklch(62.7% 0.194 149.214);
+  opacity: 1;
+}
+/* Custom Swiper navigation buttons */
+.custom-swiper-nav .swiper-button-next,
+.custom-swiper-nav .swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e5e7eb; /* Tailwind gray-200 */
+  color: #111827; /* Tailwind gray-900 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  opacity: 1;
+}
+
+.custom-swiper-nav .swiper-button-next:after,
+.custom-swiper-nav .swiper-button-prev:after {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.custom-swiper-nav .swiper-button-next,
+.custom-swiper-nav .swiper-button-prev {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.card .card-button {
+  position: absolute;
+  top: 43%;
+  box-shadow: none;
+  border-radius: 5px;
+  width: 36px;
+  height: 36px;
+  background-color: transparent;
+}
+.card .card-button.right {
+  right: 0%;
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,9 @@
+table{
+    @apply border rounded-lg my-5   
+}
+td {
+    @apply border p-3
+}
+a{
+    @apply appearance-none
+}

@@ -1,0 +1,21 @@
+.card .card-button {
+    position: absolute;
+    top: 43%;
+    box-shadow: none;
+    border-radius: 5px;
+    width: 36px;
+    height: 36px;
+    background-color: transparent;
+  }
+  .card .card-button.right {
+    right: 0%;
+  }
+  
+  
+  
+  
+  
+  
+  
+  
+  

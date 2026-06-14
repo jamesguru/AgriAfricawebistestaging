@@ -1,0 +1,83 @@
+.popupModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  position: relative;
+  max-width: 50%;
+}
+
+.close-popup {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #333; 
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-child {
+  flex: 1;
+  padding: 20px;
+}
+
+.flex-child img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+@media (max-width: 1024px){
+  .data-contents.popup-content{
+    max-width: 65%;
+  }
+}
+@media (max-width: 992px){
+  .data-contents.popup-content{
+    max-width: 75%;
+  }
+}
+@media(max-width: 640px){
+  .flex-container.data-popups{
+    display: block;
+  }
+  .data-contents.popup-content{
+    max-width: 80%;
+  }
+}
+
+.popupModal ol {
+  list-style-type: decimal; /* Ensures numbers are shown */
+  margin: 1em 0;
+  padding-left: 40px; /* Indents the list */
+}
+
+.popupModal ul {
+  list-style-type: disc;
+  margin: 1em 0;
+  padding-left: 40px;
+}
+
+li {
+  margin: 0.5em 0;
+}

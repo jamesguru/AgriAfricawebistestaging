@@ -1,0 +1,53 @@
+import React from "react";
+import Link from "next/link";
+import { GreenButton } from "@/components/Buttons/Buttons";
+import { TabCarousel } from "../components/Tabs/TabLists/TablistComponents";
+import Aboutaccordion from "@/components/Accordian/Accordian";
+import {
+  Gallery1,
+  Gallery2,
+  Gallery3,
+  Gallery4,
+  Gallery5,
+  Gallery6,
+  Gallery7,
+  AboutExpo,
+} from "@/assets/images";
+
+import { PAGEB2B } from "@/utils";
+import B2BmettingForm from "./B2BmettingForm";
+
+export const metadata = {
+  title: PAGEB2B,
+  description: PAGEB2B,
+};
+
+const page = () => {
+  return (
+    <>
+      <section>
+        <div className="relative">
+          <div className="container">
+            <div className="relative z-[9] text-white max-w-xl md:pb-0 py-20 md:pt-28 h-[350px] md:h-[443px]">
+              <h2 className="text-2xl font-extrabold tracking-[1.2px] uppercase pb-4">
+                B2B Meetings
+              </h2>
+              <h1 className="text-lg font-normal leading-6">
+                Our mission is to empower farmers and delight consumers by
+                transforming how food is grown, delivered, and enjoyed.
+              </h1>
+            </div>
+          </div>
+        </div>
+        <div className="bg-Register bg-no-repeat lg:bg-center bg-cover absolute top-0 bottom-0  left-0 right-0 lg:h-[600px] md:h-[586px] h-[516px]"></div>
+      </section>
+      <section className="bg-primary-orange">
+        <div className="container">
+          <B2BmettingForm />
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default page;

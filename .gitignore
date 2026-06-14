@@ -1,0 +1,44 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+#Exclude Large File
+# /public/Agri_Magazine.pdf
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+pnpm-lock.yaml
+package-lock.json
+package-lock*
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+/build*
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env*
+.env
+# vercel
+.vercel
+
+build.*
+# typescript
+*.tsbuildinfo
+next-env.d.ts

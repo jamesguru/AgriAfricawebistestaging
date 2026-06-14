@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+.hollow-text-og {
+    color: #006137;
+    -webkit-text-fill-color: #f99e1d;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #006137;
+}
+
+.hollow-text-bl {
+    color: #ffffff;
+    -webkit-text-fill-color: #0d67b2;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #ffffff;
+}
+
+.slider-sec button[data-testid="carousel-indicator"] {
+    height: 8px;
+    width: 8px;
+}
+
+input[type=file]::file-selector-button {
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    line-height: 18px;
+    background-color: transparent;
+    color: #1A1A1A;
+    padding: 8px 14px;
+    text-transform: uppercase;
+    border: 1px solid #1A1A1A;
+    border-radius: 2px;
+    margin: 0px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+input[type=file]::file-selector-button:hover {
+    background-color: transparent;
+    border-radius: 2px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    @apply appearance-none;
+}
+
+button.accordian-modifier>svg,
+button.accordian-modifier-not>svg {
+    display: none;
+}
+
+button.accordian-modifier::after {
+    content: '';
+    min-width: 44px;
+    height: 44px;
+    right: 40px;
+}
+
+button.accordian-modifier .accordion-btn-plus {
+    height: 44px;
+    background: url('/plus-btn.svg') no-repeat center;
+    padding: 0rem 2rem;
+}
+
+button.accordian-modifier .accordion-btn-minus {
+    height: 44px;
+    background: url('/minus-btn.svg') no-repeat center;
+    padding: 0rem 2rem;
+}
+
+button.accordian-modifier>h2[data-testid="flowbite-accordion-heading"] {
+    width: 100%;
+}
+
+/* Carousal One Styling in Landing Page */
+.slide-modifier>div:first-child {
+    gap: 32px;
+}
+
+.slide-modifier div[data-active="true"] {
+    max-width: calc(100vw - 32%);
+}
+
+.slide-modifier>div.indiana-scroll-container {
+    scroll-behavior: unset;
+}
+
+.slide-modifier div[data-active="false"] {
+    opacity: 0.4;
+    background: linear-gradient(0deg,
+            rgba(255, 255, 255, 0.5) 0%,
+            rgba(255, 255, 255, 0.5) 100%), lightgray 50% / cover no-repeat;
+}
+
+/* blog post css */
+.mainblog-sec .blog-post:last-child {
+    width: fit-content;
+}
+
+.mainblog-sec .blog-post:last-child img {
+    object-fit: contain;
+}
+
+@media (max-width:640px) {
+    .slide-modifier div[data-active="true"] {
+        max-width: 100vh;
+    }
+
+    .slide-modifier div[data-active="false"] {
+        opacity: 1;
+        background: none;
+    }
+
+    .slide-modifier>div.indiana-scroll-container {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+        @apply appearance-none;
+    }
+}
+
+.list-inside li {
+    padding-left: 25px;
+    text-indent: -20px;
+}
+
+@media (max-width:640px) {
+    .slider-title {
+        width: calc(100% - 125px);
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .welcomesec {
+        padding-top: 70px;
+    }
+}
+
+@media (max-width: 430px) {
+    .welcomesec {
+        padding-top: 120px;
+    }
+}
+
+@media (max-width: 410px) {
+    .welcomesec {
+        padding-top: 150px;
+    }
+}
+
+@media (max-width: 380px) {
+    .welcomesec {
+        padding-top: 200px;
+    }
+}
+
+@media (hover:hover) {
+    .hover-state {
+        @apply md:grid-rows-[0fr] group-hover:grid-rows-[1fr]
+    }
+}
+
+.scrollbar-hide-custom {
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+.scrollbar-hide-custom::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}

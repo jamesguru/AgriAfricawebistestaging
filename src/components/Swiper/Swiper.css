@@ -1,0 +1,47 @@
+/* Custom Swiper navigation buttons */
+.custom-swiper-nav .swiper-button-next,
+.custom-swiper-nav .swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e5e7eb; /* Tailwind gray-200 */
+  color: #111827; /* Tailwind gray-900 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  opacity: 1;
+}
+
+.custom-swiper-nav .swiper-button-next:after,
+.custom-swiper-nav .swiper-button-prev:after {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.custom-swiper-nav .swiper-button-next,
+.custom-swiper-nav .swiper-button-prev {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.card .card-button {
+  position: absolute;
+  top: 43%;
+  box-shadow: none;
+  border-radius: 5px;
+  width: 36px;
+  height: 36px;
+  background-color: transparent;
+}
+.card .card-button.right {
+  right: 0%;
+}
+
+
+
+
+
+
+
+
